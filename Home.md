@@ -12,7 +12,7 @@ Welcome to your journey into Computer Vision! This syllabus is divided into modu
 - Image formation basics
 - Cameras, sensors, and pixels
 
-### 🖼️ [Module 2: Digital Image Fundamentals](wiki/Module-2:-Digital-Image-Fundamentals)
+### 🖼️ [Module 2: Digital Image Fundamentals](https://github.com/igheyas/Computer-Vision-Tutorial/wiki/Module-2:-Digital-Image-Fundamentals)
 - Image representation: Grayscale, RGB, etc.
 - Color spaces (RGB, HSV, YCrCb)
 - Sampling and quantization
