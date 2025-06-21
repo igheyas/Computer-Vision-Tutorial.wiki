@@ -6,7 +6,7 @@ Welcome to your journey into Computer Vision! This syllabus is divided into modu
 
 ---
 
-### 📘 [Module 1: Introduction to Computer Vision](wiki/Module-1:-Introduction-to-Computer-Vision)
+### 📘 [Module 1: Introduction to Computer Vision](https://github.com/igheyas/Computer-Vision-Tutorial/wiki/Module-1:-Introduction-to-Computer-Vision)
 - What is computer vision?
 - Applications in industry and research
 - Image formation basics
