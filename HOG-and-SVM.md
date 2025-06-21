@@ -41,3 +41,7 @@ plt.show()
 ![image](https://github.com/user-attachments/assets/410e3d9a-df96-4bde-b741-8c8e659f5d5d)
 ![image](https://github.com/user-attachments/assets/7be3099b-32b9-44c1-896b-d9001faddbef)
 
+![image](https://github.com/user-attachments/assets/8614a285-9416-4dc2-bd0d-796b16216dbe)
+![image](https://github.com/user-attachments/assets/24cda049-2246-45b0-967f-01a3bfea44db)
+![image](https://github.com/user-attachments/assets/fa93ddd2-e4a0-4e18-ad6c-877017f248ad)
+![image](https://github.com/user-attachments/assets/ad4fb057-4919-4765-bfbe-0943d21e62c1)
