@@ -30,7 +30,7 @@ Welcome to your journey into Computer Vision! This syllabus is divided into modu
 - Contours and connected components
 - Superpixels
 
-### 📌 [Module 5: Feature Detection and Matching](wiki/Module-5:-Feature-Detection-and-Matching)
+### 📌 [Module 5: Feature Detection and Matching](https://github.com/igheyas/Computer-Vision-Tutorial/wiki/Module-5:-Feature-Detection-and-Matching)
 - Corner detectors (Harris, Shi-Tomasi)
 - Keypoints and descriptors (SIFT, SURF, ORB)
 - Feature matching (Brute-force, FLANN)
