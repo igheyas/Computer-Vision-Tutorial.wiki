@@ -36,7 +36,7 @@ Welcome to your journey into Computer Vision! This syllabus is divided into modu
 - Feature matching (Brute-force, FLANN)
 - Homographies and transformations
 
-### 🎞️ [Module 6: Motion and Video Analysis](wiki/Module-6:-Motion-and-Video-Analysis)
+### 🎞️ [Module 6: Motion and Video Analysis](https://github.com/igheyas/Computer-Vision-Tutorial/wiki/Module-6:-Motion-and-Video-Analysis)
 - Optical flow (Lucas-Kanade, Farneback)
 - Background subtraction
 - Object tracking (Kalman filters, Mean-shift, CamShift)
