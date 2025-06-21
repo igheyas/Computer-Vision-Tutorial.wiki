@@ -36,3 +36,8 @@ plt.show()
 ![image](https://github.com/user-attachments/assets/0c7e5592-e57d-44b1-93ce-3732a546ba1e)
 
 ![image](https://github.com/user-attachments/assets/c95d503f-0fcd-40d7-a9f1-edd840b8102f)
+
+![image](https://github.com/user-attachments/assets/1cbde6c6-a6f3-479d-887b-3517ef2b398c)
+![image](https://github.com/user-attachments/assets/410e3d9a-df96-4bde-b741-8c8e659f5d5d)
+![image](https://github.com/user-attachments/assets/7be3099b-32b9-44c1-896b-d9001faddbef)
+
