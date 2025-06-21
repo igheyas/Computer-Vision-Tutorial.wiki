@@ -24,7 +24,7 @@ Welcome to your journey into Computer Vision! This syllabus is divided into modu
 - Edge detection (Sobel, Canny)
 - Sharpening and gradient operators
 
-### ✂️ [Module 4: Image Segmentation](wiki/Module-4:-Image-Segmentation)
+### ✂️ [Module 4: Image Segmentation](https://github.com/igheyas/Computer-Vision-Tutorial/wiki/Module-4:-Image-Segmentation)
 - Thresholding (global, adaptive, Otsu)
 - Region growing, watershed
 - Contours and connected components
