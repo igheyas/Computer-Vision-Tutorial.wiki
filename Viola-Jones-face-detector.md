@@ -1,1 +1,38 @@
 ![image](https://github.com/user-attachments/assets/5f36fb7c-f38e-4601-9249-dcf29c7abf2b)
+![image](https://github.com/user-attachments/assets/ffabe4cd-bdca-40bc-b793-f9c69d94d9e8)
+![image](https://github.com/user-attachments/assets/6d6c76f2-6ae2-4577-bafa-fad00ca8eca4)
+```python
+import cv2
+import matplotlib.pyplot as plt
+
+# Load image
+img = cv2.imread('face.jpg')
+gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+
+# Load OpenCV’s pre-trained face detector
+face_cascade = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+
+# Detect faces
+faces = face_cascade.detectMultiScale(
+    gray,
+    scaleFactor=1.1,
+    minNeighbors=5,
+    minSize=(30, 30),
+    flags=cv2.CASCADE_SCALE_IMAGE
+)
+
+# Draw rectangles around detected faces
+for (x, y, w, h) in faces:
+    cv2.rectangle(img, (x, y), (x+w, y+h), (0, 255, 0), 2)
+
+# Show result
+plt.figure(figsize=(8, 6))
+plt.imshow(cv2.cvtColor(img, cv2.COLOR_BGR2RGB))
+plt.title("Viola–Jones Face Detection")
+plt.axis("off")
+plt.show()
+```
+![image](https://github.com/user-attachments/assets/c30bf2cf-8c07-47c2-a619-61aabfefda38)
+![image](https://github.com/user-attachments/assets/c4fe4941-0184-46dd-95d3-164dceefd91b)
+![image](https://github.com/user-attachments/assets/8135118f-a5c1-4f1f-b519-c3a349a48b6b)
+
