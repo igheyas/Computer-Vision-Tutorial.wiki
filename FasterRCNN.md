@@ -87,6 +87,8 @@ plt.axis('off')
 plt.title("Faster R-CNN Object Detection (blue boxes, class names)")
 plt.show()
 ```
+![image](https://github.com/user-attachments/assets/4316bcd9-3721-43ab-b862-30a87b9631c2)
+
 ![image](https://github.com/user-attachments/assets/c0139078-3a71-4b35-a3ee-71ee1fe87092)
 ![image](https://github.com/user-attachments/assets/a076c78a-a56d-4131-bf50-80089ff9c3b9)
 
