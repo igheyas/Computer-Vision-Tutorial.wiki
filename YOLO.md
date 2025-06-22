@@ -93,3 +93,9 @@ bird 0.93
 | **Real-time Speed**  | Suitable for video streams and live cameras      |
 | **Pretrained Models**| Works out-of-the-box on 80 COCO classes          |
 | **Multi-class**      | Detects birds, cars, people, and more            |
+
+![image](https://github.com/user-attachments/assets/d08302b3-fda5-4972-a80e-45a93408cb7b)
+
+![image](https://github.com/user-attachments/assets/4e4b16bf-83ce-4bd4-8168-be6367a1e618)
+![image](https://github.com/user-attachments/assets/5f29b9d6-f56f-4c39-8f7b-0193a892ae5f)
+
